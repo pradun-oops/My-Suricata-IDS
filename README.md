@@ -62,7 +62,7 @@ Quick Setup
 Bash
 
 # Clone the repository
-git clone https://github.com/yourusername/My-Suricata-IDS.git
+https://github.com/pradun-oops/My-Suricata-IDS.git
 cd My-Suricata-IDS
 
 # Install dependencies
