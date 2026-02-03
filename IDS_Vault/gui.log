@@ -1,0 +1,16 @@
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::version[0m[2m:[0m This is EveBox version 0.23.0 (rev: 55f393db); x86_64-unknown-linux-musl
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::server::main[0m[2m:[0m Using data directory /home/kali/My-Suricata-IDS/IDS_Vault
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::server::main[0m[2m:[0m Configuration database filename: "/home/kali/My-Suricata-IDS/IDS_Vault/config.sqlite"
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::sqlite::configdb[0m[2m:[0m Opening configuration database /home/kali/My-Suricata-IDS/IDS_Vault/config.sqlite
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::sqlite::connection[0m[2m:[0m Rusqlite connection: journal_mode=wal
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::sqlite::connection[0m[2m:[0m Rusqlite connection: synchronous=1
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::sqlite::connection[0m[2m:[0m Rusqlite connection: auto_vacuum=1
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::server::main[0m[2m:[0m Retention task started
+[2m2026-02-03T05:16:10-0500[0m [33m WARN[0m [2mevebox::server::main[0m[2m:[0m Failed to open GeoIP database: error=No database file found
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::server::main[0m[2m:[0m Starting server on 127.0.0.1:5636, tls=true
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::server::main[0m[2m:[0m Using directory /home/kali/My-Suricata-IDS/IDS_Vault for self signed TLS certificate and key files
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::cert[0m[2m:[0m Found existing TLS certificate and key: /home/kali/My-Suricata-IDS/IDS_Vault/cert.pem, /home/kali/My-Suricata-IDS/IDS_Vault/key.pem
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::eve::watcher[0m[2m:[0m Found EVE input file /var/log/suricata/eve.json
+[2m2026-02-03T05:16:10-0500[0m [32m INFO[0m [2mevebox::eve::watcher[0m[2m:[0m Starting EVE processor for /var/log/suricata/eve.json
+[2m2026-02-03T05:16:10-0500[0m [33m WARN[0m [2mevebox::eve::processor[0m[2m:[0m Fail to load bookmark: EOF while parsing a value at line 1 column 0
+[2m2026-02-03T05:16:10-0500[0m [31mERROR[0m [2mevebox::server::main[0m[2m:[0m Failed to start TLS HTTP service: Address in use (os error 98)
